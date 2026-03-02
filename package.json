@@ -1,0 +1,20 @@
+{
+  "name": "icp-builder-skill",
+  "version": "1.0.0",
+  "description": "ICP Builder: Extract and structure Ideal Customer Profiles from marketing agency client intake forms",
+  "main": "scripts/build-icp.js",
+  "scripts": {
+    "build-icp": "node scripts/build-icp.js",
+    "intake-forms": "node scripts/google-forms-intake.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["icp", "ideal-customer-profile", "marketing", "lead-gen", "agency"],
+  "author": "MarketingBot",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

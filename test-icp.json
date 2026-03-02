@@ -1,0 +1,31 @@
+[
+  {
+    "icp_id": "icp-1772423296810-nse6jl3js",
+    "company_name": "TechFlow Solutions",
+    "firmographics": {
+      "company_name": "TechFlow Solutions",
+      "company_size": "1-50",
+      "industries": [
+        "B2B SaaS"
+      ],
+      "revenue_range": null,
+      "geographies": [
+        "US (West Coast)"
+      ]
+    },
+    "psychographics": {
+      "pain_points": [
+        "Long sales cycles",
+        "low conversion rates"
+      ],
+      "core_values": [
+        "Efficiency",
+        "data-driven"
+      ],
+      "job_titles": [],
+      "messaging_tone": "Professional"
+    },
+    "confidence_score": 0.86,
+    "generated_at": "2026-03-02T03:48:16.810Z"
+  }
+]
